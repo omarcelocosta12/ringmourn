@@ -11,6 +11,10 @@ var home := Vector3.ZERO
 var target := -1  # index into the last `foes`, or -1
 ## What it does while nobody is near. Null, it stands at home.
 var patrol: Patrol
+## Its next blow gets this far, when that is further than its usual distance to attack.
+var arm := 0.0
+## How long it rests between blows, as a share of what its behaviour says.
+var rests := 1.0
 
 var _random: RandomNumberGenerator
 var _pause := 0
@@ -27,6 +31,15 @@ func _init(how: EnemyBehaviour, start: Vector3, random: RandomNumberGenerator) -
 ## Somebody hurt it: for a while it goes after them however far they are.
 func rouse() -> void:
 	_roused = ROUSED_FOR
+
+
+func is_resting() -> bool:
+	return _pause > 0
+
+
+## Which way round it goes: 1 or -1.
+func side() -> float:
+	return _side
 
 
 ## `foes` holds positions of living opponents; `current` is the index of the one being
@@ -51,6 +64,7 @@ func decide(at: Vector3, yaw: float, foes: Array[Vector3], current: int, busy: b
 		return Intent.create(0, gap.normalized() * hurry, aim, 0)
 	if _pause == 0:
 		_pause = _random.randi_range(behaviour.min_pause, behaviour.max_pause)
+		_pause = roundi(_pause * rests)
 		_side = 1.0 if _random.randf() < 0.5 else -1.0
 		var blow := Intent.ATTACK
 		if behaviour.skill_share > 0.0 and _random.randf() < behaviour.skill_share:
@@ -67,6 +81,8 @@ func decide(at: Vector3, yaw: float, foes: Array[Vector3], current: int, busy: b
 
 ## How near it wants to be: in reach to attack, a little beyond its distance to rest.
 func _comfort() -> float:
+	if _pause == 0 and arm > 0.0:
+		return arm
 	if _pause == 0 or behaviour.keep_away == 0.0:
 		return behaviour.attack_distance
 	return maxf(behaviour.attack_distance, behaviour.keep_away + 1.0)

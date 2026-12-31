@@ -90,12 +90,16 @@ const FOES := [
 	"watcher",
 	"gnawer_pup",
 	"two_shadows",
+	"hedge_boar",
 	"ninth_door",
 	"ring_jackdaw",
-	"root_sprout"
+	"root_sprout",
+	"repeated_stag",
+	"stag_copy",
+	"bark_bear"
 ]
 ## Places a quest may name before their scene exists. Take them out as they enter `Places`.
-const PLACES_TO_COME := ["avelorn"]
+const PLACES_TO_COME := ["orvelune"]
 
 var tables: Dictionary[String, Dictionary] = {}
 var problems := PackedStringArray()

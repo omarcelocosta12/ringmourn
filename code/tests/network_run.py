@@ -66,6 +66,7 @@ if not problems:
     back = math.dist(runner["returned_at"], host["returned_at"])
     check("dies and comes back healthy", runner["health_after_return"] == 100 and back < 0.05, f"{runner['health_after_return']} health, {back:.3f} m apart")
     check("leaving removes the character", host["players_after_two_left"] == 2, host["players_after_two_left"])
+    check("Esc asks before leaving", host["asked_before_leaving"], host["asked_before_leaving"])
     check("Esc returns the host to the menu", host["back_in_menu"], host["back_in_menu"])
     check("host leaving is explained", "anfitrião" in watcher.get("ended", ""), watcher.get("ended"))
 for line in stuck:

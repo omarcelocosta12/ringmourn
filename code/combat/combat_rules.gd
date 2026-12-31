@@ -31,19 +31,21 @@ static func damage_after_block(damage: int, blocked: bool, share := BLOCKED_SHAR
 	return maxi(1, roundi(damage * share)) if blocked else damage
 
 
-## Everything that changes a blow before it is taken from somebody's health.
+## Everything that changes a blow before it is taken from somebody's health. `edge` is what comes
+## from who strikes whom: levels, and a critical.
 static func damage(
 	attack: AttackDefinition,
 	open: bool,
 	blocked: bool,
 	warded: bool,
 	share := BLOCKED_SHARE,
-	protection := 0.0
+	protection := 0.0,
+	edge := 1.0
 ) -> int:
 	var amount := attack.damage * (attack.opening_bonus if open else 1.0)
 	if warded:
 		amount *= WARDED_SHARE
-	amount *= 1.0 - protection
+	amount *= (1.0 - protection) * edge
 	return maxi(1, damage_after_block(roundi(amount), blocked, share))
 
 

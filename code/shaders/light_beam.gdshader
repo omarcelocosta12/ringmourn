@@ -22,7 +22,9 @@ void vertex() {
 void fragment() {
 	float across = abs(UV.x * 2.0 - 1.0);
 	float streaks = 0.65 + 0.35 * sin(UV.x * 23.0 + sin(TIME * 0.21) * 2.0) * sin(UV.x * 9.0 - TIME * 0.13);
-	float body = pow(1.0 - across, 1.6) * streaks;
+	// At its very edge `across` can be a hair over one, and a power of less than nothing is no number:
+	// one such pixel glows like a lamp.
+	float body = pow(max(0.0, 1.0 - across), 1.6) * streaks;
 	float ends = smoothstep(0.0, 0.45, UV.y) * (1.0 - smoothstep(0.72, 1.0, UV.y));
 	ALBEDO = color;
 	ALPHA = body * ends * strength * shown * 0.6;

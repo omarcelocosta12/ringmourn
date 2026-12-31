@@ -4,12 +4,12 @@
 
 [Página de apresentação em português](index.html) · [Em português, em resumo](#em-português)
 
-![The Warrior fights a Rootbound in the Clearing of the First Echo](media/fight.jpg)
+![The Warrior fights a Rootbound on a road of the Vale](media/fight.jpg)
 
 | | |
 |---|---|
 | ![Nove Lares, the village of nine homes](media/village.jpg) | ![The ring in the clearing](media/ring.jpg) |
-| ![The Old Watch, on its hill](media/old_watch.jpg) | ![A Mourner throws its grief](media/mourner.jpg) |
+| ![The Old Watch, a broken tower](media/old_watch.jpg) | ![A Mourner throws its grief](media/mourner.jpg) |
 | ![The tombs under the watchtower](media/dungeon.jpg) | ![Making a new hero](media/new_hero.jpg) |
 
 ## The world
@@ -20,25 +20,30 @@ Each region gives away one part of the truth, each boss stands for something tha
 
 ## What is in it today
 
-- **The Vale**, an open region with no loading screens: a village, a river, woods, hills and houses you can walk into.
+- **The Vale**, an open region with no loading screens, in autumn light: a village, farms along the roads, a river, woods, hills and three houses you can walk into.
 - **12 quests**, with choices the world remembers.
-- **13 kinds of enemies**, two of them bosses, and a dungeon under an old watchtower. Packs walk rounds while nobody is near.
-- **The Warrior**, man and woman, with four weapons and four armour sets. Mage, Paladin, Archer and Necromancer can be played in a test version.
-- Loot, shops, potions, a map that fills in as you walk, a companion fox and saved campaigns.
-
+- **14 kinds of enemies**, two of them bosses, and a dungeon under an old watchtower. Packs walk rounds while nobody is near.
+- **Five classes**, man and woman, each with its own clothes, weapons, skills and gestures: Warrior, Paladin, Mage, Archer and Necromancer. The Warrior is the one tried the most; the balance of the others is still being tuned.
+- **92 items** to find or buy, in four rarities, and four armour sets for the Warrior.
+- **A menu with an opening**, a stage for the heroes, and music, which is a placeholder for now.
+- Shops, potions, a map that fills in as you walk, a companion fox and saved campaigns.
 - **Levels and talents**: experience, five attributes, critical blows and three talent branches for each class.
 
-![The character sheet, with the three talent branches of the Warrior](media/talents.jpg)
+![The five classes: Warrior, Mage, Paladin, Archer and Necromancer](media/classes.jpg)
 
-**Next: the Forest of Nymor**, a wood that copied itself. A first sample can be played, with a stag that always comes in threes and a bear that wears the forest.
+| | |
+|---|---|
+| ![The menu, with the broken ring behind the hero](media/menu.jpg) | ![The talents of the Warrior in the character screen](media/talents.jpg) |
+
+The work now is on the Vale, the first part of the game. **After it: the Forest of Nymor**, a wood that copied itself. A first sample can be played, with a stag that always comes in threes and a bear that wears the forest.
 
 | | |
 |---|---|
 | ![Three stags, only one of them real](media/nymor.jpg) | ![The Bark Bear stands up before it strikes](media/bark_bear.jpg) |
 
-**Not there yet:** finished models for the other four classes, the other seven regions, music, and online play.
+**Not there yet:** a legendary armour of its own for each class, the final music, the other seven regions, and online play.
 
-![The four armour sets: common, rare, epic and legendary](media/armours.jpg)
+![The four armour sets of the Warrior: common, rare, epic and legendary](media/armours.jpg)
 
 ## How it is made
 
@@ -49,8 +54,8 @@ I direct this project and AI builds it with me. I decide where the game goes, se
 | Engine | Godot 4.8, typed GDScript, Jolt physics |
 | Models and textures | Blender 5.3, driven by Python scripts |
 | Bodies, clothes under the armour and animations | [Quaternius](https://quaternius.com) packs (CC0), reworked |
-| Sound effects | ElevenLabs |
-| Tests | gdUnit4: 594 automated tests and 25 automatic playthroughs |
+| Sound effects and placeholder music | ElevenLabs |
+| Tests | gdUnit4: 734 automated tests and 25 automatic playthroughs |
 | AI | Claude and Claude Code, by Anthropic |
 
 ## What you can read here
@@ -72,11 +77,11 @@ The full source, the models, the sounds and the story stay in a private reposito
 
 ## Em português
 
-RPG de fantasia em terceira pessoa, feito em Godot 4.8 e inspirado nos MMORPG clássicos. É um protótipo jogável a solo: uma região inteira, 12 missões, uma masmorra, dois bosses e um Guerreiro completo. Este repositório é uma montra com imagens e partes do código; o jogo completo está num repositório privado. A [página de apresentação](index.html) conta o resto.
+RPG de fantasia em terceira pessoa, feito em Godot 4.8 e inspirado nos MMORPG clássicos. É um protótipo jogável a solo: uma região inteira, 12 missões, uma masmorra, dois bosses e cinco classes, em homem e mulher. Este repositório é uma montra com imagens e partes do código; o jogo completo está num repositório privado. A [página de apresentação](index.html) conta o resto.
 
 ## Credits
 
-Created and directed by Marcelo Costa. Code, words and tools made with Claude, by Anthropic. Sound effects by ElevenLabs. Base characters, clothes and animations by Quaternius (CC0). Made with [Godot Engine](https://godotengine.org) (MIT).
+Created and directed by Marcelo Costa. Code, words and tools made with Claude, by Anthropic. Sound effects and placeholder music by ElevenLabs. Base characters, clothes and animations by Quaternius (CC0). Made with [Godot Engine](https://godotengine.org) (MIT).
 
 ## Rights
 

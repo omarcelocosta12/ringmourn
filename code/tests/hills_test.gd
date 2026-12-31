@@ -34,6 +34,9 @@ func test_places_houses_and_fords_stay_level() -> void:
 	for home: Array in plan.homes:
 		var at := ValePlan.to_ground(plan.spot_in(home[1], home[2], home[3]))
 		assert_float(land.swell_at(at)).is_less(0.12)
+	for id: String in plan.homesteads:
+		var home := ValePlan.to_ground(plan.homesteads[id].at)
+		assert_float(land.swell_at(home)).override_failure_message(id).is_less(0.12)
 	for ford in plan.fords:
 		assert_float(land.swell_at(ValePlan.to_ground(ford))).is_less(0.05)
 

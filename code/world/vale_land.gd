@@ -21,10 +21,10 @@ static var _relief: Image
 
 var size: Vector2
 ## The banks and the bed of the river, over level ground: this alone says where one can stand.
-var heights: Image = load(FOLDER + "avelorn_height.res")
-var paint: Image = load(FOLDER + "avelorn_paint.res")
-var ways: Image = load(FOLDER + "avelorn_ways.res")
-var bake: ValeBake = load(FOLDER + "avelorn_bake.res")
+var heights: Image = load(FOLDER + "orvelune_height.res")
+var paint: Image = load(FOLDER + "orvelune_paint.res")
+var ways: Image = load(FOLDER + "orvelune_ways.res")
+var bake: ValeBake = load(FOLDER + "orvelune_bake.res")
 
 var _wide := heights.get_width()
 var _high := heights.get_data().to_float32_array()
@@ -130,6 +130,20 @@ func can_stand_near(ground: Vector2, reach: float) -> bool:
 		if can_stand(ground + Vector2.from_angle(turn * TAU / 8.0) * reach):
 			return true
 	return false
+
+
+## The same for the middle of a pixel, where nothing has to be blended.
+func can_stand_on(pixel: Vector2i) -> bool:
+	var rim := size * 0.5 - (Vector2(pixel) * PIXEL - size * 0.5).abs()
+	var height := _high[pixel.y * _wide + pixel.x] if minf(rim.x, rim.y) > RIM else 9.0
+	return height > -0.2 and height < 0.42
+
+
+## The ground spot in the middle of a pixel.
+func spot_of(pixel: Vector2i) -> Vector3:
+	var seen := Vector2(pixel) * PIXEL - size * 0.5
+	var at := ValePlan.to_ground(Vector2(seen.x, -seen.y))
+	return Vector3(at.x, swell_at(at), at.y)
 
 
 ## Metres from the side of the nearest road, faint ones too.

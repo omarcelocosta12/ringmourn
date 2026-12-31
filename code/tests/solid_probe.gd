@@ -11,7 +11,12 @@ const LOW := 0.55
 const HIGH := 1.35
 const SMALLEST := 3  # cells: less than this is the edge of something
 const SOFT := [
+	"_horizon",  # only drawn from afar
+	"_far",
+	"_shade",  # only casts a shadow
 	"grass",
+	"tuft",
+	"laundry",
 	"asphodel",
 	"bush",
 	"fern",

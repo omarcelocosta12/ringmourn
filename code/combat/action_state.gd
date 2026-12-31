@@ -11,6 +11,7 @@ const DODGE_TICKS := 28
 const UNTOUCHABLE := Vector2i(1, 18)
 const DODGE_OPENS := 20
 const CATCHES_BREATH := 24
+const WHOLE_POINT := 600
 
 var kind := Kind.FREE
 var ticks := 0
@@ -23,10 +24,11 @@ var cooldowns := PackedInt32Array()
 var ward := 0
 ## Ticks until it can roll again.
 var winded := 0
-## What skills are paid with, and what is gathered towards the next point, in sixtieths.
+## What skills are paid with, and what is gathered towards the next point: tenths of a
+## point a second, one tick at a time.
 var power := 100
 var most_power := 100
-var power_per_second := 0
+var power_per_second := 0.0
 var _gathered := 0
 
 
@@ -42,9 +44,9 @@ func step(
 	ticks += 1
 	winded = maxi(0, winded - 1)
 	ward = maxi(0, ward - 1)
-	_gathered += power_per_second
-	gain(_gathered / 60)
-	_gathered %= 60
+	_gathered += roundi(power_per_second * 10.0)
+	gain(_gathered / WHOLE_POINT)
+	_gathered %= WHOLE_POINT
 	cooldowns.resize(skills.size())
 	for index in cooldowns.size():
 		cooldowns[index] = maxi(0, cooldowns[index] - 1)
