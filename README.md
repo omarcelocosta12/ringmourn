@@ -47,7 +47,7 @@ The work now is on the Vale, the first part of the game. **After it: the Forest 
 
 ## How it is made
 
-I direct this project and AI builds it with me. I decide where the game goes, set the rules for its art and story, play it, and approve or reject what comes out. Claude, by Anthropic, writes the code, the tests and the Blender scripts.
+I direct this project. I decide where the game goes, set the rules for its art and story, play it, and approve or reject what comes out.
 
 | | |
 |---|---|
@@ -56,7 +56,6 @@ I direct this project and AI builds it with me. I decide where the game goes, se
 | Bodies, clothes under the armour and animations | [Quaternius](https://quaternius.com) packs (CC0), reworked |
 | Sound effects and placeholder music | ElevenLabs |
 | Tests | gdUnit4: 735 automated tests and 25 automatic playthroughs |
-| AI | Claude and Claude Code, by Anthropic |
 
 ## What you can read here
 
@@ -81,7 +80,7 @@ RPG de fantasia em terceira pessoa, feito em Godot 4.8 e inspirado nos MMORPG cl
 
 ## Credits
 
-Created and directed by Marcelo Costa. Code, words and tools made with Claude, by Anthropic. Sound effects and placeholder music by ElevenLabs. Base characters, clothes and animations by Quaternius (CC0). Made with [Godot Engine](https://godotengine.org) (MIT).
+Created and directed by Marcelo Costa. Sound effects and placeholder music by ElevenLabs. Base characters, clothes and animations by Quaternius (CC0). Made with [Godot Engine](https://godotengine.org) (MIT).
 
 ## Rights
 
