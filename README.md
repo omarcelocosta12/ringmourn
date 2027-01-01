@@ -4,13 +4,13 @@
 
 [Página de apresentação em português](index.html) · [Em português, em resumo](#em-português)
 
-![The Warrior fights a Rootbound on a road of the Vale](media/fight.jpg)
+![The five classes in front of the broken ring: Warrior, Mage, Paladin, Archer and Necromancer](media/classes.jpg)
 
 | | |
 |---|---|
 | ![Nove Lares, the village of nine homes](media/village.jpg) | ![The ring in the clearing](media/ring.jpg) |
-| ![The Old Watch, a broken tower](media/old_watch.jpg) | ![A Mourner throws its grief](media/mourner.jpg) |
-| ![The tombs under the watchtower](media/dungeon.jpg) | ![Making a new hero](media/new_hero.jpg) |
+| ![The Old Watch, a broken tower](media/old_watch.jpg) | ![The Warrior fights a Rootbound on a road of the Vale](media/fight.jpg) |
+| ![A Mourner attacks by the tombs under the watchtower](media/dungeon.jpg) | ![Making a new hero](media/new_hero.jpg) |
 
 ## The world
 
@@ -29,10 +29,10 @@ Each region gives away one part of the truth, each boss stands for something tha
 - Shops, potions, a map that fills in as you walk, a companion fox and saved campaigns.
 - **Levels and talents**: experience, five attributes, critical blows and three talent branches for each class.
 
-![The five classes: Warrior, Mage, Paladin, Archer and Necromancer](media/classes.jpg)
-
 | | |
 |---|---|
+| ![The Paladin raises her shield against a Mourner](media/mourner.jpg) | ![The Mage freezes a Gnawer](media/fight_mage.jpg) |
+| ![The Archer shoots at a Hedge Boar](media/fight_archer.jpg) | ![The Necromancer with her scythe, against a Rootbound](media/fight_necromancer.jpg) |
 | ![The menu, with the broken ring behind the hero](media/menu.jpg) | ![The talents of the Warrior in the character screen](media/talents.jpg) |
 
 The work now is on the Vale, the first part of the game. **After it: the Forest of Nymor**, a wood that copied itself. A first sample can be played, with a stag that always comes in threes and a bear that wears the forest.
@@ -55,7 +55,7 @@ I direct this project and AI builds it with me. I decide where the game goes, se
 | Models and textures | Blender 5.3, driven by Python scripts |
 | Bodies, clothes under the armour and animations | [Quaternius](https://quaternius.com) packs (CC0), reworked |
 | Sound effects and placeholder music | ElevenLabs |
-| Tests | gdUnit4: 734 automated tests and 25 automatic playthroughs |
+| Tests | gdUnit4: 735 automated tests and 25 automatic playthroughs |
 | AI | Claude and Claude Code, by Anthropic |
 
 ## What you can read here

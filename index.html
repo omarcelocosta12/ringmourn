@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width">
 <meta name="description" content="Ringmourn: um RPG de fantasia em terceira pessoa, inspirado nos MMORPG clássicos. Protótipo jogável a solo, feito em Godot.">
 <meta property="og:title" content="Ringmourn">
-<meta property="og:image" content="https://raw.githubusercontent.com/omarcelocosta12/ringmourn/main/media/menu.jpg">
+<meta property="og:image" content="https://raw.githubusercontent.com/omarcelocosta12/ringmourn/main/media/classes.jpg">
 <title>Ringmourn</title>
 <meta name="claude:search" content="Página de apresentação de Ringmourn, um RPG de fantasia em terceira pessoa feito em Godot. Mostra imagens do jogo, a premissa da história, o que já se joga e as ferramentas usadas. Fundo de floresta escura com imagens grandes.">
 <style>
@@ -24,11 +24,11 @@ img{display:block;width:100%;height:auto}figure{margin:0}figcaption{color:var(--
 <body>
 <style>
 .hero{position:relative;padding:0;background:var(--deep)}
-.hero img{height:min(78vh,760px);object-fit:cover;object-position:60% 40%}
+.hero img{height:min(78vh,760px);object-fit:cover;object-position:50% 45%}
 .hero div{position:absolute;inset:auto 0 0;padding:120px max(18px,calc((100% - 1160px)/2)) 32px;background:linear-gradient(transparent,#0a1511e6 55%)}
 .hero h1{font-size:clamp(40px,8vw,84px);margin:0 0 .15em}.hero p{font-size:clamp(17px,2.4vw,21px);margin:0;max-width:54ch}
 </style>
-<section class="hero"><img src="media/fight.jpg" alt="O Guerreiro luta com um Enraizado numa estrada do Vale">
+<section class="hero"><img src="media/classes.jpg" alt="Guerreira, Mago, Paladina, Arqueiro e Necromante em frente ao anel de pedra partido, no outono do Vale">
 <div><h1>Ringmourn</h1><p>Um RPG de fantasia em terceira pessoa, inspirado nos MMORPG clássicos. Protótipo jogável a solo, feito em Godot.</p></div></section>
 
 <style>.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--deep)}@media(max-width:800px){.story{grid-template-columns:minmax(0,1fr)}}</style>
@@ -40,9 +40,9 @@ img{display:block;width:100%;height:auto}figure{margin:0}figcaption{color:var(--
 <style>.now ul{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 32px}.now b{display:block;font:700 46px/1 "Alegreya",serif;color:var(--gold)}.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:22px}.pics img{aspect-ratio:16/9;object-fit:cover}</style>
 <section class="now"><h2>O que já se joga</h2>
 <ul><li><b>1</b>região aberta, sem ecrãs de carregamento</li><li><b>12</b>missões, com escolhas que o mundo recorda</li><li><b>50</b>níveis, com três ramos de talentos por classe</li><li><b>1</b>masmorra por baixo de uma torre de vigia</li><li><b>5</b>classes, em homem e mulher: Guerreiro, Paladino, Mago, Arqueiro e Necromante</li><li><b>92</b>objetos para encontrar ou comprar, em quatro raridades</li></ul>
-<div class="pics"><figure><img src="media/mourner.jpg" alt="Uma Carpideira lança uma bola de fogo ao Guerreiro"><figcaption>A Carpideira chora mortos que não são seus</figcaption></figure><figure><img src="media/dungeon.jpg" alt="Um Enraizado ataca o Guerreiro na sala dos túmulos"><figcaption>Os túmulos, na masmorra Por Baixo da Vigia</figcaption></figure><figure><img src="media/old_watch.jpg" alt="A torre partida da Vigia Velha, ao fim da estrada"><figcaption>A Vigia Velha, por cima da masmorra</figcaption></figure><figure><img src="media/ring.jpg" alt="O caminho até ao anel de pedra da clareira"><figcaption>O anel da Clareira do Primeiro Eco</figcaption></figure></div></section>
+<div class="pics"><figure><img loading="lazy" src="media/fight.jpg" alt="A Guerreira luta com um Enraizado numa estrada do Vale"><figcaption>Um Enraizado na estrada da clareira</figcaption></figure><figure><img src="media/dungeon.jpg" alt="Uma Carpideira lança uma bola de fogo ao Guerreiro junto à sala dos túmulos"><figcaption>Os túmulos, na masmorra Por Baixo da Vigia</figcaption></figure><figure><img src="media/old_watch.jpg" alt="A torre partida da Vigia Velha, ao fim da estrada"><figcaption>A Vigia Velha, por cima da masmorra</figcaption></figure><figure><img src="media/ring.jpg" alt="O caminho até ao anel de pedra da clareira"><figcaption>O anel da Clareira do Primeiro Eco</figcaption></figure></div></section>
 
-<section style="background:var(--deep)"><h2>Cinco classes</h2><p>Cada uma tem roupa, armas, habilidades e gestos próprios. O Guerreiro é a mais testada; o equilíbrio das outras ainda está a ser afinado.</p><img src="media/classes.jpg" alt="Guerreira, Mago, Paladina, Arqueiro e Necromante, lado a lado"><div class="pics" style="margin-top:22px"><figure><img src="media/menu.jpg" alt="O menu do jogo, com o nome, um anel de pedra partido e uma Guerreira"><figcaption>O menu. A música é provisória</figcaption></figure><figure><img src="media/talents.jpg" alt="O ecrã da personagem com os três ramos de talentos do Guerreiro"><figcaption>Os talentos do Guerreiro</figcaption></figure></div></section>
+<section style="background:var(--deep)"><h2>Cinco classes</h2><p>Cada uma tem roupa, armas, habilidades e gestos próprios. O Guerreiro é a mais testada; o equilíbrio das outras ainda está a ser afinado.</p><div class="pics"><figure><img loading="lazy" src="media/mourner.jpg" alt="A Paladina levanta o escudo contra a bola de fogo de uma Carpideira"><figcaption>Paladina contra uma Carpideira</figcaption></figure><figure><img loading="lazy" src="media/fight_mage.jpg" alt="O Mago gela um Rói-Nomes com o cajado"><figcaption>Mago contra um Rói-Nomes</figcaption></figure><figure><img loading="lazy" src="media/fight_archer.jpg" alt="O Arqueiro dispara sobre um Javali da Sebe"><figcaption>Arqueiro contra um Javali da Sebe</figcaption></figure><figure><img loading="lazy" src="media/fight_necromancer.jpg" alt="A Necromante, de foice na mão, em frente a um Enraizado"><figcaption>Necromante contra um Enraizado</figcaption></figure><figure><img src="media/menu.jpg" alt="O menu do jogo, com o nome, um anel de pedra partido e uma Guerreira"><figcaption>O menu. A música é provisória</figcaption></figure><figure><img src="media/talents.jpg" alt="O ecrã da personagem com os três ramos de talentos do Guerreiro"><figcaption>Os talentos do Guerreiro</figcaption></figure></div></section>
 
 <section><h2>Depois do Vale: Floresta de Nymor</h2><p>Uma floresta que se copiou a si mesma. Há uma primeira amostra jogável; por agora, o trabalho está todo no Vale.</p><div class="pics"><figure><img src="media/nymor.jpg" alt="Três veados iguais de cabeça baixa, um deles com as hastes acesas"><figcaption>Veado Repetido: são três, e só um fere</figcaption></figure><figure><img src="media/bark_bear.jpg" alt="Um urso coberto de casca, de pé dentro de um círculo vermelho"><figcaption>Urso de Casca</figcaption></figure></div></section>
 
